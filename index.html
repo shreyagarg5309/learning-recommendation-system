@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Recommender - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Personalized Learning Recommender</h1>
+        
+        <!-- ========================================== -->
+        <!-- 1. LOGIN SECTION (For Returning Users)     -->
+        <!-- ========================================== -->
+        <div id="login-section" style="background: #f9fbfc; padding: 20px; border-radius: 6px; border: 1px solid #e1e8ed; margin-bottom: 30px;">
+            <h2 style="margin-bottom: 15px; color: #34495e;">Log In</h2>
+            <input type="text" id="login-name" placeholder="Enter your registered name" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cccccc; border-radius: 4px;">
+            <button id="login-btn" style="width: 100%; background-color: #2ecc71; color: white; padding: 12px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Log In</button>
+            <p id="login-message" style="text-align: center; font-weight: bold; margin-top: 10px;"></p>
+        </div>
+
+        <!-- ========================================== -->
+        <!-- 2. REGISTRATION SECTION (For New Users)    -->
+        <!-- ========================================== -->
+        <div id="register-section" style="background: #f9fbfc; padding: 20px; border-radius: 6px; border: 1px solid #e1e8ed;">
+            <h2 style="margin-bottom: 15px; color: #34495e;">New User? Sign Up Here</h2>
+            
+            <input type="text" id="reg-name" placeholder="Create a username" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cccccc; border-radius: 4px;">
+            
+            <select id="reg-topic" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cccccc; border-radius: 4px;">
+                <option value="Python">Python</option>
+                <option value="Web Dev">Web Dev</option>
+                <option value="Databases">Databases</option>
+            </select>
+            
+            <select id="reg-level" style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #cccccc; border-radius: 4px;">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+            
+            <button id="register-btn" style="width: 100%; background-color: #3498db; color: white; padding: 12px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;">Register & Start</button>
+            <p id="reg-message" style="text-align: center; font-weight: bold; margin-top: 10px;"></p>
+        </div>
+        
+        <!-- Team Footer -->
+        <footer style="text-align: center; margin-top: 40px; color: #7f8c8d; font-size: 14px;">
+            <p><strong>Project Team:</strong></p>
+            <p>Shreya Garg | Shreya Gupta | Shreya Mamgain | Shreya Vimal</p>
+        </footer>
+
+    </div>
+
+    <!-- Notice we only link app.js now! MySQL handles our courses. -->
+    <script src="app.js"></script>
+</body>
+</html>
